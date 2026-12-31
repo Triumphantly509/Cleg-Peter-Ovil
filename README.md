@@ -36,7 +36,7 @@ Lab - inter vlan, root bridge, etherchannel, native, blackhole vlans, portfast,b
 |SNMP - Manager - Agent - GNS3 - Zabbix  |<a href="https://github.com/Triumphantly509/SNMP---Manager---Agent---GNS3---Zabbix"> SNMP - Manager - Agent - GNS3 - Zabbix|
 | GRE - IPSEC tunnel configuration  |<a href="https://github.com/Triumphantly509/GRE---IPSEC-tunnel-configuration"> GRE - IPSEC tunnel configuration|
 | STANDARD-EXTENDED-ACL  |<a href="https://github.com/Triumphantly509/standard-extended-ACL-config"> STANDARD-EXTENDED-ACL|
-
+| Standalone Wireless APs with VLANs and Inter-VLAN Routing  |<a href="https://github.com/Triumphantly509/standard-extended-ACL-config"> Standalone Wireless APs with VLANs and Inter-VLAN Routing|
 
 
 
