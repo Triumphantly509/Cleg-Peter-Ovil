@@ -38,6 +38,7 @@ Lab - inter vlan, root bridge, etherchannel, native, blackhole vlans, portfast,b
 | STANDARD-EXTENDED-ACL  |<a href="https://github.com/Triumphantly509/standard-extended-ACL-config"> STANDARD-EXTENDED-ACL|
 | Standalone Wireless APs with VLANs, Inter-VLAN Routing and DHCP  |<a href="https://github.com/Triumphantly509/Standalone-Wireless-APs-with-VLANs-and-Inter-VLAN-Routing"> Standalone Wireless APs with VLANs, Inter-VLAN Routing and DHCP|
 | Lightweight Wireless APs with VLANs, Inter-VLAN Routing and DHCP  |<a href="https://github.com/Triumphantly509/Lightweight-wireless-Aps"> Lightweight Wireless APs with VLANs, Inter-VLAN Routing and DHCP|
+| Lightweight Wireless APs with VLANs, Inter-VLAN Routing and DHCP - Web-based configuration interface  |<a href="https://github.com/Triumphantly509/Lightweight-wireless-Aps"> Lightweight Wireless APs with VLANs, Inter-VLAN Routing and DHCP - Web-based configuration interface|
 
 
 
